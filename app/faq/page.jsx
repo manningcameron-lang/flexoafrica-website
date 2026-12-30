@@ -23,15 +23,8 @@ const faqs = [
   },
   {
     q: "Can you prepare my artwork?",
-    a: (
-      <>
-        Yes. AMBER, our specialist repro AI, prepares it and a prepress person checks
-        every file. R499 a job excl VAT, first job free.{" "}
-        <Link href="/amber-repro" className="text-accent font-semibold underline-offset-4 hover:underline">
-          See AMBER Repro
-        </Link>
-      </>
-    ),
+    a: "Yes. AMBER, our specialist repro AI, prepares it and a prepress person checks every file. R499 a job excl VAT, first job free.",
+    link: { href: "/amber-repro", label: "See AMBER Repro" },
   },
   {
     q: "How do I get a quote?",
@@ -59,9 +52,26 @@ const faqs = [
   },
 ];
 
+// The same questions and answers in the format search engines and AI assistants read.
+// Built from the list above, so the two can never disagree. Keep every "a" as plain text.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
 export default function FAQPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
       <section className="bg-surface-subtle border-b border-ink/10">
         <div className="container-x py-20 sm:py-24">
           <span className="eyebrow">FAQ</span>
@@ -93,7 +103,17 @@ export default function FAQPage() {
                     <PlusIcon />
                   </span>
                 </summary>
-                <dd className="mt-4 text-ink-muted leading-relaxed">{item.a}</dd>
+                <dd className="mt-4 text-ink-muted leading-relaxed">
+                  {item.a}
+                  {item.link && (
+                    <>
+                      {" "}
+                      <Link href={item.link.href} className="text-accent font-semibold underline-offset-4 hover:underline">
+                        {item.link.label}
+                      </Link>
+                    </>
+                  )}
+                </dd>
               </details>
             ))}
           </dl>
