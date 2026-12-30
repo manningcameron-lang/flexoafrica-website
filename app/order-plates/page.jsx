@@ -7,7 +7,7 @@ export const metadata = {
   ...pageSeo("/order-plates"),
   title: "Order Flexo Plates Online with Live Pricing",
   description:
-    "Order flexographic plates online with live ZAR pricing and live tracking. Three tiers, fourteen specs, Standard 48-72 hour or Express 24-36 hour turnaround.",
+    "Order flexographic plates online with live ZAR pricing and live tracking. Three tiers, fourteen specs, Standard 48-72 hour or Express 24-48 hour turnaround.",
 };
 
 const jsonLd = {
