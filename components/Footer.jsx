@@ -60,6 +60,11 @@ export default function Footer() {
               </Link>
             </li>
             <li>
+              <Link href="/amber-repro" className="text-white/80 hover:text-white">
+                AMBER Repro
+              </Link>
+            </li>
+            <li>
               <a
                 href={site.portalUrl}
                 target="_blank"
