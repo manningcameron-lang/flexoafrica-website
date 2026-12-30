@@ -17,9 +17,9 @@ const amber = {
 
 export const metadata = {
   ...pageSeo("/amber-repro"),
-  title: "AMBER Repro",
+  title: { absolute: "Flexo Artwork and Repro Service, R499 a Job | AMBER by Flexo Africa" },
   description:
-    "Artwork in. PDF for approval in 24 hours. AMBER, our specialist repro AI, preps your artwork for flexo and a real prepress person checks every file. R499 a job excl VAT, first job free.",
+    "Flexo artwork prepared for printers across South Africa at a fixed R499 a job excl VAT. PDF for approval within 24 hours on working days. First job free, one per company.",
 };
 
 const jsonLd = {
@@ -40,6 +40,8 @@ const jsonLd = {
     "@type": "Offer",
     price: "499",
     priceCurrency: "ZAR",
+    priceSpecification: { "@type": "UnitPriceSpecification", price: "499", priceCurrency: "ZAR", valueAddedTaxIncluded: false, unitText: "job" },
+    areaServed: { "@type": "Country", name: "South Africa" },
     url: amber.uploadUrl,
     description: "Per job, excl VAT, 2 rounds of changes included. First job free, one per company.",
   },
@@ -76,6 +78,16 @@ function Hero() {
             Artwork in. PDF for approval in 24 hours.
           </h1>
           <p className="mt-4 text-lg text-ink-muted max-w-2xl">
+            Flexo Africa in Durban prepares flexo artwork for packaging and label
+            printers across South Africa, at a fixed price of R499 a job excl VAT.
+            No DTP person needed. You send the artwork and the press details, and
+            get a PDF for approval within 24 hours on working days.
+          </p>
+          <p className="mt-3 text-lg text-ink font-medium max-w-2xl">
+            You can use AMBER for the artwork only. You do not have to order your
+            plates from us.
+          </p>
+          <p className="mt-3 text-ink-muted max-w-2xl">
             AMBER, our specialist repro AI, preps your artwork for flexo. A real
             prepress person checks every file before it goes to you.
           </p>
@@ -289,6 +301,14 @@ function Plainly() {
 
 function Faq() {
   const faqs = [
+    {
+      q: "How much does flexo artwork cost per job?",
+      a: "R499 excl VAT a job, with 2 rounds of changes. One job is one artwork in one size. Your first job is free, one per company.",
+    },
+    {
+      q: "Which printers is this for?",
+      a: "Label, bag, flexible packaging and paper printers who print flexo and have no DTP person, or more work than their DTP person can handle.",
+    },
     {
       q: "Who actually does the work?",
       a: "AMBER, our repro AI, prepares the file. A member of our prepress team checks every file before it goes back to you.",

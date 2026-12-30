@@ -23,6 +23,7 @@ export default function ServicesPage() {
       <Substrates />
       <QualityControl />
       <Turnaround />
+      <AmberArtwork />
       <Process />
       <CTABanner primaryLabel="Request a Quote" />
     </>
@@ -127,10 +128,34 @@ function Turnaround() {
         </div>
         <div className="text-white/80 text-lg leading-relaxed">
           <p>
-            Standard turnaround is 3 to 5 working days from artwork sign-off to dispatch.
+            Standard turnaround is 48 to 72 hours from artwork sign-off to dispatch.
             Urgent jobs are accommodated where possible. We'll tell you up front what's
             realistic for your specific job.
           </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function AmberArtwork() {
+  return (
+    <section className="section">
+      <div className="container-x">
+        <div className="rounded-2xl border border-ink/10 bg-white shadow-card p-8 sm:p-10 grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
+          <div>
+            <span className="eyebrow">AMBER repro</span>
+            <h2 className="mt-3 text-3xl font-bold text-ink">Flexo artwork and repro, R499 a job</h2>
+            <p className="mt-3 text-ink-muted max-w-2xl">
+              AMBER, our specialist repro AI, prepares your flexo artwork and a prepress
+              person checks every file, with a PDF for approval within 24 hours on working
+              days. It is R499 a job excl VAT with 2 rounds of changes, and your first job
+              is free.
+            </p>
+          </div>
+          <Link href="/amber-repro" className="btn-primary whitespace-nowrap justify-self-start">
+            See AMBER Repro
+          </Link>
         </div>
       </div>
     </section>

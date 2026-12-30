@@ -239,7 +239,7 @@ function ToolsFaq() {
   const items = [
     {
       q: "What counts as a run?",
-      a: "Every time you generate a report, PDF, or output from a tool. Uploading files and browsing history is free.",
+      a: "Every time you generate a report, PDF, or output from a tool.",
     },
     {
       q: "Can I cancel any time?",

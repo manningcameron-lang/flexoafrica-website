@@ -202,7 +202,7 @@ export default function PoliciesPage() {
 
           <h3 className="font-semibold text-ink mt-6 mb-2">Lead Times</h3>
           <ul className="list-disc list-inside text-slate-600 space-y-1">
-            <li><strong>Standard:</strong> 3 to 5 working days from artwork approval</li>
+            <li><strong>Standard:</strong> 48 to 72 hours from artwork approval</li>
             <li><strong>Urgent:</strong> Accommodated where possible. Contact us to confirm availability</li>
           </ul>
           <p className="text-slate-600 mt-3">
