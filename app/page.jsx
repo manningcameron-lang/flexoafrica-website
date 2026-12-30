@@ -8,9 +8,34 @@ export const metadata = {
   ...pageSeo("/"),
 };
 
+// Company details for search engines (a business card Google can read). Not visible on the page.
+// Everything comes from lib/site.js, so a change there updates it here too.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${site.url}/#organization`,
+  name: site.name,
+  legalName: site.legalName,
+  url: site.url,
+  logo: `${site.url}${site.logo}`,
+  description: site.description,
+  email: site.contact.email,
+  telephone: site.contact.phoneTel,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: site.contact.address.city,
+    addressRegion: site.contact.address.province,
+    addressCountry: "ZA",
+  },
+};
+
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Hero />
       <TrustStrip />
       <WhatWeDo />
