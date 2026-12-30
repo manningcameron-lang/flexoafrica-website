@@ -11,7 +11,7 @@ export const metadata = {
 const faqs = [
   {
     q: "What's your typical turnaround time?",
-    a: "Standard turnaround is 3 to 5 working days from artwork sign-off to dispatch. Urgent jobs are accommodated where possible. We'll give you a realistic timeline up front for your specific job.",
+    a: "Standard turnaround is 48 to 72 hours from artwork sign-off to dispatch. Urgent jobs are accommodated where possible. We'll give you a realistic timeline up front for your specific job.",
   },
   {
     q: "What substrates do you supply plates for?",
@@ -20,6 +20,18 @@ const faqs = [
   {
     q: "How do I send my artwork?",
     a: "Email your files to sales@flexoafrica.com or send via WhatsApp. We accept the usual print-ready formats (PDF, AI, EPS, TIFF). If your file is too large, we'll set up a secure transfer.",
+  },
+  {
+    q: "Can you prepare my artwork?",
+    a: (
+      <>
+        Yes. AMBER, our specialist repro AI, prepares it and a prepress person checks
+        every file. R499 a job excl VAT, first job free.{" "}
+        <Link href="/amber-repro" className="text-accent font-semibold underline-offset-4 hover:underline">
+          See AMBER Repro
+        </Link>
+      </>
+    ),
   },
   {
     q: "How do I get a quote?",
