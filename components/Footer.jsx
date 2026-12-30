@@ -12,9 +12,8 @@ export default function Footer() {
         <div className="md:col-span-1">
           <div className="bg-white rounded-lg p-3 inline-block">
             <img
-              src="/images/logo.png"
+              src={site.logo}
               alt={`${site.name} logo`}
-              width="120"
               height="40"
               className="h-10 w-auto"
             />

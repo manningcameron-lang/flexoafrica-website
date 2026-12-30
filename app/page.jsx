@@ -46,12 +46,12 @@ function Hero() {
       </div>
 
       {/* Decorative logo on the right (desktop only) */}
-      <div className="pointer-events-none absolute -right-16 top-1/2 -translate-y-1/2 hidden lg:block">
+      <div className="pointer-events-none absolute right-6 top-1/2 -translate-y-1/2 hidden lg:block">
         <img
-          src="/images/logo.png"
+          src="/images/flexo-africa-logo-1300.png"
           alt=""
           aria-hidden="true"
-          className="h-[420px] w-auto opacity-15"
+          className="w-[480px] h-auto opacity-15"
         />
       </div>
 

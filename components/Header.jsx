@@ -32,9 +32,8 @@ export default function Header() {
       <div className="container-x flex h-16 items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2 text-ink font-semibold tracking-tight">
           <img
-            src="/images/logo.png"
+            src={site.logo}
             alt={`${site.name} logo`}
-            width="120"
             height="40"
             className="h-10 w-auto"
           />
