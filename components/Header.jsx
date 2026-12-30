@@ -10,6 +10,7 @@ const nav = [
   { href: "/services",     label: "Services" },
   { href: "/tools",        label: "Tools" },
   { href: "/order-plates", label: "Order Plates" },
+  { href: "/amber-repro",  label: "AMBER Repro" },
   { href: "/studio",       label: "Studio" },
   { href: "/contact",      label: "Contact" },
 ];
