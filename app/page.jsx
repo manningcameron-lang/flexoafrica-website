@@ -15,6 +15,7 @@ export default function HomePage() {
       <TrustStrip />
       <WhatWeDo />
       <SelfServeStrip />
+      <AmberTeaser />
       <WhyUs />
       <StudioTeaser />
       <CTABanner />
@@ -105,6 +106,37 @@ function WhatWeDo() {
               <p className="mt-2 text-sm text-ink-muted">{s.blurb}</p>
             </div>
           ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function AmberTeaser() {
+  return (
+    <section className="section">
+      <div className="container-x">
+        <div className="rounded-2xl border border-ink/10 bg-white shadow-card p-8 sm:p-10 grid gap-8 md:grid-cols-[auto_1fr_auto] md:items-center">
+          <img
+            src="/images/amber/amber-logo-512.png"
+            alt="AMBER logo"
+            width="96"
+            className="h-auto w-20 sm:w-24 rounded-2xl"
+          />
+          <div>
+            <span className="eyebrow">Meet AMBER</span>
+            <h2 className="mt-2 text-2xl sm:text-3xl font-bold text-ink">
+              Artwork in. PDF for approval in 24 hours.
+            </h2>
+            <p className="mt-2 text-ink-muted max-w-2xl">
+              AMBER, our specialist repro AI, preps your artwork for flexo and a real
+              prepress person checks every file. R499 a job excl VAT, 2 rounds of
+              changes included, first job free.
+            </p>
+          </div>
+          <Link href="/amber-repro" className="btn-primary whitespace-nowrap justify-self-start">
+            See AMBER Repro
+          </Link>
         </div>
       </div>
     </section>
