@@ -18,6 +18,7 @@ const jsonLd = {
     "@type": "Organization",
     name: site.legalName,
     url: site.url,
+    logo: `${site.url}${site.logo}`,
   },
   areaServed: [
     { "@type": "Country", name: "South Africa" },
@@ -36,7 +37,7 @@ const jsonLd = {
         name: t.name,
         description: t.blurb,
         serviceType: "Flexographic plate manufacturing",
-        provider: { "@type": "Organization", name: site.legalName, url: site.url },
+        provider: { "@type": "Organization", name: site.legalName, url: site.url, logo: `${site.url}${site.logo}` },
       },
       url: site.configuratorUrl,
     })),
