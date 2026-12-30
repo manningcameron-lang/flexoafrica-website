@@ -59,7 +59,7 @@ export default function SelfServeStrip() {
             </h3>
             <p className="mt-3 text-ink-muted">
               Three plate tiers, fourteen specs. Live ZAR pricing in the
-              configurator. Standard 48 to 72 hour turnaround, Express 24 to 36.
+              configurator. Standard 48 to 72 hour turnaround, Express 24 to 48.
             </p>
             <ul className="mt-6 space-y-2 text-sm text-ink">
               <li className="flex items-start gap-2"><Check /> Crystal, Surface Engineered, Standard</li>

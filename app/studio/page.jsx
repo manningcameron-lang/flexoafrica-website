@@ -73,7 +73,7 @@ function RenderingsSection() {
           </h2>
           <p className="mt-4 text-ink-muted text-lg leading-relaxed">
             High-quality 3D renders of your packaging for presentations,
-            catalogues, or social. No physical sample needed — just your artwork
+            catalogues, or social. No physical sample needed, just your artwork
             and substrate.
           </p>
           <Link href="/contact" className="btn-primary mt-8 inline-flex">
@@ -101,7 +101,7 @@ function DigitalRunsSection() {
             </h2>
             <p className="mt-4 text-ink-muted text-lg leading-relaxed">
               No plates, no artwork restrictions. Print any design directly onto
-              stand-up zipper pouches — ideal for product launches, test markets,
+              stand-up zipper pouches, ideal for product launches, test markets,
               and short promotional runs. Five standard sizes available with low
               minimum orders per variant.
             </p>

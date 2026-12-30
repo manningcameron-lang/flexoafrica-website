@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="md:col-span-1">
           <div className="bg-white rounded-lg p-3 inline-block">
             <img
-              src={site.logo}
+              src={site.logoSmall}
               alt={`${site.name} logo`}
               height="40"
               className="h-10 w-auto"
