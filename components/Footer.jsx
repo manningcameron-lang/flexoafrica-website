@@ -51,7 +51,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="text-white/80 hover:text-white"
               >
-                Free flexo prepress tools
+                Flexo prepress tools
               </a>
             </li>
             <li>
