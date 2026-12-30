@@ -55,6 +55,7 @@ export default function OrderPlatesPage() {
       <Hero />
       <Tiers />
       <Turnaround />
+      <AmberLine />
       <HowItWorks />
       <SelfServeVsQuote />
 
@@ -174,6 +175,26 @@ function Turnaround() {
             <p className="mt-2 text-5xl font-bold">{t.express.time}</p>
             <p className="mt-1 text-white/70">{t.express.unit}</p>
           </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ─── AMBER repro line ─────────────────────────────────────────────── */
+
+function AmberLine() {
+  return (
+    <section className="pt-16">
+      <div className="container-x">
+        <div className="rounded-xl border border-ink/10 bg-surface-subtle p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <p className="text-ink">
+            <span className="font-semibold">Need the artwork prepped too?</span>{" "}
+            AMBER repro: R499 a job excl VAT, 2 rounds of changes, first job free.
+          </p>
+          <Link href="/amber-repro" className="btn-secondary whitespace-nowrap">
+            About AMBER Repro
+          </Link>
         </div>
       </div>
     </section>
