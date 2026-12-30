@@ -22,6 +22,7 @@ const jsonLd = {
     "@type": "Organization",
     name: site.legalName,
     url: site.url,
+    logo: `${site.url}${site.logo}`,
   },
   offers: [
     { "@type": "Offer", name: "7 day trial", price: "0",    priceCurrency: "ZAR", url: site.toolsSignupUrl },
